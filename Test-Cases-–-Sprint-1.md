@@ -373,7 +373,168 @@ Side-by-side comparison of dataset before and after preparation is displayed.
 
 **Actual Result:**  
 
+**Status:** Not Executed 
+
+---
+
+## Step 5 – Results
+
+---
+
+### TC-S5-01
+**Test Case ID:** TC-S5-01  
+**Title:** Display all required performance metrics  
+**Related Requirement ID:** REQ-S5-01  
+**Priority:** High  
+
+**Preconditions:** Model trained successfully  
+
+**Test Steps:**
+1. Navigate to Step 5  
+
+**Expected Result:**  
+The following metrics are displayed:
+- Accuracy
+- Sensitivity
+- Specificity
+- Precision
+- F1 Score
+- AUC-ROC
+
+**Actual Result:**  
+
 **Status:** Not Executed  
+
+---
+
+### TC-S5-02
+**Test Case ID:** TC-S5-02  
+**Title:** Metrics calculated using test dataset only  
+**Related Requirement ID:** REQ-S5-02, VAL-S5-05  
+**Priority:** Critical  
+
+**Test Steps:**
+1. Inspect metric calculation logic (technical validation)  
+
+**Expected Result:**  
+Metrics are computed strictly from test dataset.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S5-03
+**Test Case ID:** TC-S5-03  
+**Title:** Display confusion matrix correctly  
+**Related Requirement ID:** REQ-S5-03  
+**Priority:** High  
+
+**Test Steps:**
+1. Navigate to Step 5  
+
+**Expected Result:**  
+2x2 confusion matrix displays:
+- True Positive
+- True Negative
+- False Positive
+- False Negative
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S5-04
+**Test Case ID:** TC-S5-04  
+**Title:** Validate confusion matrix totals  
+**Related Requirement ID:** VAL-S5-03  
+**Priority:** Critical  
+
+**Test Steps:**
+1. Sum confusion matrix values  
+
+**Expected Result:**  
+Sum equals total number of test samples.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S5-05
+**Test Case ID:** TC-S5-05  
+**Title:** Trigger amber warning when Sensitivity < 70%  
+**Related Requirement ID:** REQ-S5-04  
+**Priority:** High  
+
+**Test Steps:**
+1. Use model configuration with Sensitivity below 70%  
+
+**Expected Result:**  
+Amber warning message displayed.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S5-06
+**Test Case ID:** TC-S5-06  
+**Title:** Trigger red alert when Sensitivity < 50%  
+**Related Requirement ID:** REQ-S5-05  
+**Priority:** Critical  
+
+**Test Steps:**
+1. Use model configuration with Sensitivity below 50%  
+
+**Expected Result:**  
+Red critical banner displayed.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S5-07
+**Test Case ID:** TC-S5-07  
+**Title:** Disable certificate generation when Sensitivity < 50%  
+**Related Requirement ID:** REQ-S5-09  
+**Priority:** Critical  
+
+**Test Steps:**
+1. Trigger red alert condition  
+2. Attempt to generate certificate  
+
+**Expected Result:**  
+Certificate generation is blocked.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S5-08
+**Test Case ID:** TC-S5-08  
+**Title:** Display warning when AUC < 0.75  
+**Related Requirement ID:** REQ-S5-07  
+**Priority:** High  
+
+**Test Steps:**
+1. Use model configuration with AUC below 0.75  
+
+**Expected Result:**  
+Separation warning message displayed.
+
+**Actual Result:**  
+
+**Status:** Not Executed   
 
 ---
 
