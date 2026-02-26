@@ -6,7 +6,40 @@ This document contains all testable requirements extracted from the User Guide b
 
 ## Step 0 – Specialty Selection
 
+### Functional Requirements
+
+**REQ-S0-01**  
+The system must display a list of supported medical specialties for selection.
+
+**REQ-S0-02**  
+Selecting a specialty must update the tool context (labels, dataset references, and clinical wording) to match the chosen specialty.
+
+**REQ-S0-03**  
+If the user changes specialty after starting the pipeline, the system must request confirmation and reset the pipeline upon confirmation.
+
+---
+
+### Error & Validation Behaviour
+
+**VAL-S0-01**  
+If the user cancels the specialty change confirmation, the current pipeline state must remain unchanged.
+
 ## Step 1 – Clinical Context
+
+### Functional Requirements
+
+**REQ-S1-01**  
+The system must display the clinical context information for the selected specialty in plain clinical language.
+
+**REQ-S1-02**  
+The user must be able to proceed to Step 2 using the "Next" action without completing any additional input.
+
+---
+
+### Error & Validation Behaviour
+
+**VAL-S1-01**  
+If specialty context content is not available, the system must display a clear informational message instead of a blank page.
 
 ## Step 2 – Data Exploration
 
@@ -144,6 +177,45 @@ Violation of this rule must be considered a critical defect.
 
 ## Step 4 – Model & Parameters
 
+### Functional Requirements
+
+**REQ-S4-01**  
+The system must allow the user to select one model type from the supported list:
+- KNN
+- SVM
+- Decision Tree
+- Random Forest
+- Logistic Regression
+- Naive Bayes
+
+**REQ-S4-02**  
+For the selected model, the system must display relevant parameter controls (e.g., sliders/dropdowns) and provide plain-language descriptions.
+
+**REQ-S4-03**  
+The system must allow enabling/disabling Auto-Retrain.
+
+**REQ-S4-04**  
+When Auto-Retrain is enabled, adjusting a parameter must trigger model retraining automatically.
+
+**REQ-S4-05**  
+When Auto-Retrain is disabled, parameter changes must not retrain the model until the user clicks a "Train Model" action.
+
+**REQ-S4-06**  
+The user must be able to add a trained model to a comparison list/table using a "Compare" action.
+
+---
+
+### Error & Validation Behaviour
+
+**VAL-S4-01**  
+Parameter values must be constrained to valid ranges (no out-of-range values allowed via UI).
+
+**VAL-S4-02**  
+If training fails, the system must display a clear error message and keep the user on Step 4.
+
+**VAL-S4-03**  
+If no model has been trained, the "Compare" action must be disabled or show an informational message.
+
 ## Step 5 – Results
 
 ### Functional Requirements
@@ -206,6 +278,27 @@ Performance metrics must be calculated strictly using test data.
 Using training data for metric calculation must be considered a critical defect.
 
 ## Step 6 – Explainability
+
+### Functional Requirements
+
+**REQ-S6-01**  
+The system must display an overall feature importance view that ranks the most influential measurements for the trained model.
+
+**REQ-S6-02**  
+The system must provide a single-patient explanation view where the user can select a test patient and see which features pushed the prediction toward high-risk vs low-risk.
+
+**REQ-S6-03**  
+Explainability outputs must be presented in plain clinical language and must include a disclaimer that explanations indicate association, not causation.
+
+---
+
+### Error & Validation Behaviour
+
+**VAL-S6-01**  
+If explainability is not supported for the selected model, the system must display an informational message and recommend switching to a supported model.
+
+**VAL-S6-02**  
+If no trained model is available, Step 6 must not show explanations and must instruct the user to complete Step 4 and Step 5 first.
 
 ## Step 7 – Ethics & Bias
 
