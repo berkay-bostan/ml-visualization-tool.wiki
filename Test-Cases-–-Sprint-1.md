@@ -374,3 +374,179 @@ Side-by-side comparison of dataset before and after preparation is displayed.
 **Actual Result:**  
 
 **Status:** Not Executed  
+
+---
+
+## Step 7 – Ethics & Bias
+
+---
+
+### TC-S7-01
+**Test Case ID:** TC-S7-01  
+**Title:** Display subgroup performance table (gender + age groups)  
+**Related Requirement ID:** REQ-S7-01  
+**Priority:** High  
+
+**Preconditions:** Model results are available (Step 5 completed)  
+
+**Test Steps:**
+1. Navigate to Step 7  
+2. Locate subgroup performance table  
+
+**Expected Result:**  
+Table displays metrics (Accuracy, Sensitivity, Specificity) for:
+- Male
+- Female
+- Age groups: 18–60, 61–75, 76+
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S7-02
+**Test Case ID:** TC-S7-02  
+**Title:** Calculate subgroup metrics using test dataset only  
+**Related Requirement ID:** VAL-S7-02  
+**Priority:** Critical  
+
+**Preconditions:** Test dataset is available  
+
+**Test Steps:**
+1. Navigate to Step 7  
+2. Verify subgroup metrics calculation source (technical validation / implementation review)  
+
+**Expected Result:**  
+Subgroup metrics are computed strictly from the test dataset (not training).
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S7-03
+**Test Case ID:** TC-S7-03  
+**Title:** Trigger bias warning when subgroup sensitivity is >10 points lower  
+**Related Requirement ID:** REQ-S7-03  
+**Priority:** Critical  
+
+**Preconditions:** Use a dataset/model configuration where a subgroup sensitivity gap exists  
+
+**Test Steps:**
+1. Navigate to Step 7  
+2. Compare subgroup sensitivity values to overall sensitivity  
+
+**Expected Result:**  
+Red bias warning banner appears when any subgroup sensitivity is more than 10 percentage points lower than overall sensitivity.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S7-04
+**Test Case ID:** TC-S7-04  
+**Title:** No bias warning when sensitivity gap is within threshold  
+**Related Requirement ID:** REQ-S7-03  
+**Priority:** High  
+
+**Preconditions:** Use dataset/model where subgroup sensitivity differences are within 10 points  
+
+**Test Steps:**
+1. Navigate to Step 7  
+2. Observe bias warning status  
+
+**Expected Result:**  
+No red bias warning banner is shown.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S7-05
+**Test Case ID:** TC-S7-05  
+**Title:** EU AI Act checklist shows pre-checked items  
+**Related Requirement ID:** REQ-S7-05  
+**Priority:** Medium  
+
+**Preconditions:** Step 2 completed (data source documented), Step 6 completed (explanations available)  
+
+**Test Steps:**
+1. Navigate to Step 7  
+2. Locate EU AI Act checklist  
+
+**Expected Result:**  
+Two checklist items are pre-checked:
+- Model outputs include explanations (Step 6)
+- Training data source is documented (Step 2)
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S7-06
+**Test Case ID:** TC-S7-06  
+**Title:** User can manually confirm remaining checklist items  
+**Related Requirement ID:** REQ-S7-06  
+**Priority:** Medium  
+
+**Test Steps:**
+1. Navigate to Step 7  
+2. Toggle remaining checklist items  
+
+**Expected Result:**  
+User can check/uncheck remaining items and changes are reflected immediately.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S7-07
+**Test Case ID:** TC-S7-07  
+**Title:** Show under-representation warning when a group is under-represented >15 points  
+**Related Requirement ID:** REQ-S7-07  
+**Priority:** High  
+
+**Preconditions:** Use dataset with a known demographic imbalance  
+
+**Test Steps:**
+1. Navigate to Step 7  
+2. Review training data representation chart  
+3. Observe warnings  
+
+**Expected Result:**  
+Warning banner appears if any group is under-represented by more than 15 percentage points.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S7-08
+**Test Case ID:** TC-S7-08  
+**Title:** Handle missing demographic columns gracefully  
+**Related Requirement ID:** VAL-S7-01  
+**Priority:** High  
+
+**Preconditions:** Dataset missing gender and/or age columns  
+
+**Test Steps:**
+1. Train model with dataset lacking demographic columns  
+2. Navigate to Step 7  
+
+**Expected Result:**  
+System displays clear message stating which required demographic fields are missing and subgroup calculations are not shown.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
