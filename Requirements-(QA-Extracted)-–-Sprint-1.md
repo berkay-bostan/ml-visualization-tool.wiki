@@ -50,6 +50,34 @@ After saving Column Mapper, a green confirmation message must be displayed.
 **REQ-S2-10**  
 If Column Mapper is not saved, Step 3 must remain inaccessible.
 
+### Error & Validation Behaviour
+
+**VAL-S2-01**  
+If the uploaded file is not in .csv format:  
+- The system must reject the file  
+- Display a red error banner  
+- Provide clear message: "Invalid file format. Please upload a CSV file."
+
+**VAL-S2-02**  
+If file size exceeds 50MB:  
+- Upload must be blocked  
+- Display error message explaining size limit
+
+**VAL-S2-03**  
+If dataset has fewer than 10 rows:  
+- Show validation error  
+- Prevent user from proceeding
+
+**VAL-S2-04**  
+If no numeric column exists:  
+- Display warning  
+- Prevent progression to Step 3
+
+**VAL-S2-05**  
+If Column Mapper is not saved:  
+- Step 3 remains visually locked (greyed out)  
+- Tooltip message: "Complete Column Mapper to unlock Step 3."
+
 ## Step 3 – Data Preparation
 
 ## Step 4 – Model & Parameters
