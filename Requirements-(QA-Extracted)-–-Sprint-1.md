@@ -146,6 +146,65 @@ Violation of this rule must be considered a critical defect.
 
 ## Step 5 – Results
 
+### Functional Requirements
+
+**REQ-S5-01**  
+The system must display the following performance metrics:
+- Accuracy
+- Sensitivity
+- Specificity
+- Precision
+- F1 Score
+- AUC-ROC
+
+**REQ-S5-02**  
+The system must calculate performance metrics using only the test dataset.
+
+**REQ-S5-03**  
+The system must display a 2x2 confusion matrix with clearly labeled:
+- True Positive
+- True Negative
+- False Positive
+- False Negative
+
+**REQ-S5-04**  
+If Sensitivity < 70%, the system must display an amber warning message.
+
+**REQ-S5-05**  
+If Sensitivity < 50%, the system must display a red critical alert banner.
+
+**REQ-S5-06**  
+If Accuracy < 65%, the system must display a reliability warning.
+
+**REQ-S5-07**  
+If AUC < 0.75, the system must display a separation warning.
+
+**REQ-S5-08**  
+All warning messages must clearly explain the clinical implication.
+
+**REQ-S5-09**  
+If Sensitivity < 50%, certificate generation must be disabled.
+
+---
+
+### Error & Validation Behaviour
+
+**VAL-S5-01**  
+If metric values cannot be calculated (e.g., division by zero), the system must display a clear calculation error message.
+
+**VAL-S5-02**  
+If no model has been trained, the Results page must not display performance metrics.
+
+**VAL-S5-03**  
+Confusion matrix values must sum correctly to total test sample size.
+
+**VAL-S5-04**  
+Metric values must be rounded consistently (e.g., 2 decimal places).
+
+**VAL-S5-05 – Test Data Protection Rule**  
+Performance metrics must be calculated strictly using test data.  
+Using training data for metric calculation must be considered a critical defect.
+
 ## Step 6 – Explainability
 
 ## Step 7 – Ethics & Bias
