@@ -208,3 +208,55 @@ Using training data for metric calculation must be considered a critical defect.
 ## Step 6 – Explainability
 
 ## Step 7 – Ethics & Bias
+
+### Functional Requirements
+
+**REQ-S7-01**  
+The system must display subgroup performance for:
+- Male patients
+- Female patients
+- Age groups: 18–60, 61–75, 76+
+
+For each subgroup, the system must show:
+- Accuracy
+- Sensitivity
+- Specificity
+
+**REQ-S7-02**  
+The system must compare subgroup Sensitivity against the overall Sensitivity.
+
+**REQ-S7-03 – Bias Warning Rule**  
+If any subgroup Sensitivity is more than 10 percentage points lower than the overall Sensitivity, the system must display a red bias warning banner.
+
+**REQ-S7-04**  
+The system must include an EU AI Act compliance checklist with multiple yes/no items.
+
+**REQ-S7-05**  
+Two checklist items must be pre-checked based on completion of previous steps:
+- Model outputs include explanations (completed in Step 6)
+- Training data source is documented (shown in Step 2)
+
+**REQ-S7-06**  
+The user must be able to manually confirm the remaining checklist items.
+
+**REQ-S7-07**  
+The system must display training data representation charts for gender and age, and warn if a group is under-represented by more than 15 percentage points.
+
+**REQ-S7-08**  
+The system must provide real-world AI failure case study cards for educational purposes.
+
+---
+
+### Error & Validation Behaviour
+
+**VAL-S7-01**  
+If subgroup calculation is not possible due to missing demographic columns, the system must display a clear message indicating what data is missing.
+
+**VAL-S7-02**  
+Subgroup metrics must be calculated using the same test dataset used in Step 5.
+
+**VAL-S7-03**  
+Bias warning calculations must be reproducible and based on clearly displayed numeric values.
+
+**VAL-S7-04**  
+Checklist state must persist during the user session unless the pipeline is reset.
