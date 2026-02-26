@@ -80,6 +80,68 @@ If Column Mapper is not saved:
 
 ## Step 3 – Data Preparation
 
+### Functional Requirements
+
+**REQ-S3-01**  
+The system must allow the user to define the train/test split ratio using a slider.
+
+**REQ-S3-02**  
+The system must clearly display the selected split ratio (e.g., 80% training / 20% testing).
+
+**REQ-S3-03**  
+The system must provide options for handling missing values:
+- Median (recommended)
+- Mode
+- Remove patients
+
+**REQ-S3-04**  
+The system must provide normalization options:
+- Z-score
+- Min-Max
+- None
+
+**REQ-S3-05**  
+Normalization must be applied only if Z-score or Min-Max is selected.
+
+**REQ-S3-06**  
+If class imbalance is detected, the system must provide the option to apply SMOTE.
+
+**REQ-S3-07**  
+SMOTE must be applied only to training data and never to test data.
+
+**REQ-S3-08**  
+After clicking "Apply Preparation Settings", the system must display a side-by-side comparison of data before and after preparation.
+
+**REQ-S3-09**  
+The system must split the dataset into training and testing sets before model training.
+
+**REQ-S3-10**  
+Normalization parameters (mean, std, min, max) must be calculated using training data only.
+
+**REQ-S3-11**  
+The same normalization parameters must be applied to the test dataset.
+
+---
+
+### Error & Validation Behaviour
+
+**VAL-S3-01**  
+If no preparation method is selected, default settings must be applied automatically.
+
+**VAL-S3-02**  
+If invalid split ratio is selected (e.g., 0% training), the system must prevent progression and display validation warning.
+
+**VAL-S3-03**  
+If SMOTE is applied without class imbalance, the system should display informational warning.
+
+**VAL-S3-04**  
+If normalization is set to "None", no scaling must be applied to either training or testing data.
+
+**VAL-S3-05 – Data Leakage Protection Rule**  
+The system must ensure that normalization parameters are NOT calculated using test data.
+
+Violation of this rule must be considered a critical defect.
+
 ## Step 4 – Model & Parameters
 
 ## Step 5 – Results
