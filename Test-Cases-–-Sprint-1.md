@@ -236,3 +236,141 @@ Pipeline state remains unchanged.
 **Actual Result:**  
 
 **Status:** Not Executed  
+
+---
+
+## Step 3 – Data Preparation
+
+---
+
+### TC-S3-01
+**Test Case ID:** TC-S3-01  
+**Title:** Validate train/test split ratio display  
+**Related Requirement ID:** REQ-S3-01, REQ-S3-02  
+**Priority:** High  
+
+**Preconditions:** User is on Step 3  
+
+**Test Steps:**
+1. Move split ratio slider  
+2. Observe displayed ratio  
+
+**Expected Result:**  
+Selected split ratio is clearly displayed (e.g., 80% training / 20% testing).
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S3-02
+**Test Case ID:** TC-S3-02  
+**Title:** Prevent invalid split ratio  
+**Related Requirement ID:** VAL-S3-02  
+**Priority:** Critical  
+
+**Test Steps:**
+1. Attempt to set training ratio to 0%  
+
+**Expected Result:**  
+System prevents progression and displays validation warning.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S3-03
+**Test Case ID:** TC-S3-03  
+**Title:** Apply Z-score normalization correctly  
+**Related Requirement ID:** REQ-S3-04, REQ-S3-10, REQ-S3-11  
+**Priority:** Critical  
+
+**Test Steps:**
+1. Select Z-score normalization  
+2. Apply preparation settings  
+
+**Expected Result:**  
+Normalization parameters are calculated using training data only and applied to both datasets.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S3-04
+**Test Case ID:** TC-S3-04  
+**Title:** Verify no scaling when "None" selected  
+**Related Requirement ID:** REQ-S3-05, VAL-S3-04  
+**Priority:** High  
+
+**Test Steps:**
+1. Select "None" normalization  
+2. Apply preparation  
+
+**Expected Result:**  
+No scaling is applied to training or test data.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S3-05
+**Test Case ID:** TC-S3-05  
+**Title:** Apply SMOTE only to training data  
+**Related Requirement ID:** REQ-S3-06, REQ-S3-07  
+**Priority:** Critical  
+
+**Test Steps:**
+1. Select SMOTE  
+2. Apply preparation  
+
+**Expected Result:**  
+SMOTE is applied only to training dataset.  
+Test dataset remains unchanged.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S3-06
+**Test Case ID:** TC-S3-06  
+**Title:** Verify data leakage protection  
+**Related Requirement ID:** VAL-S3-05  
+**Priority:** Critical  
+
+**Test Steps:**
+1. Apply normalization  
+2. Inspect normalization logic (technical validation)  
+
+**Expected Result:**  
+Normalization parameters are NOT calculated using test data.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
+
+---
+
+### TC-S3-07
+**Test Case ID:** TC-S3-07  
+**Title:** Display before/after comparison  
+**Related Requirement ID:** REQ-S3-08  
+**Priority:** Medium  
+
+**Test Steps:**
+1. Apply preparation settings  
+
+**Expected Result:**  
+Side-by-side comparison of dataset before and after preparation is displayed.
+
+**Actual Result:**  
+
+**Status:** Not Executed  
