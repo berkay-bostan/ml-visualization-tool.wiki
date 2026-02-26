@@ -3,7 +3,7 @@
 
 This wiki contains all Quality Assurance documentation for the ML Visualization Tool project.
 
-## 📌 Sprint 1 – Foundation & Design
+##  Sprint 1 – Foundation & Design
 
 ### 🔎 Requirements
 - Requirements (QA Extracted) – Sprint 1
