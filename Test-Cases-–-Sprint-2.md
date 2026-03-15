@@ -2,88 +2,109 @@
 
 ## Step 2 – Data Exploration
 
-### TC-S2-01
-**Title:** Upload valid CSV file  
-**Preconditions:** User is on Step 2  
-**Steps:** Upload a valid CSV file under 50MB with at least 10 rows and one numeric column  
-**Expected Result:** File uploads successfully, success banner appears, dataset summary is shown  
+### TC-S2-10
+**Related User Story:** US-010  
+**Title:** Select target variable successfully  
+**Preconditions:** A valid dataset is loaded in Step 2  
+**Steps:**  
+1. Open the target variable selection control  
+2. Select a valid target column  
+3. Save the selection  
+
+**Expected Result:**  
+The selected column is marked as the target variable successfully.  
+
 **Status:** Not Executed
 
-### TC-S2-02
-**Title:** Reject non-CSV file  
-**Preconditions:** User is on Step 2  
-**Steps:** Attempt to upload a non-CSV file  
-**Expected Result:** Upload is rejected and red error banner appears  
+---
+
+### TC-S2-11
+**Related User Story:** US-011  
+**Title:** Prevent navigation to Step 3 without selecting target variable  
+**Preconditions:** A valid dataset is loaded but no target variable is selected  
+**Steps:**  
+1. Attempt to navigate to Step 3  
+
+**Expected Result:**  
+Navigation is blocked and a warning or validation message is displayed.  
+
 **Status:** Not Executed
 
-### TC-S2-03
-**Title:** Reject file larger than 50MB  
-**Preconditions:** User is on Step 2  
-**Steps:** Attempt to upload a CSV file larger than 50MB  
-**Expected Result:** Upload is blocked and size limit error is displayed  
+---
+
+### TC-S2-12
+**Related User Story:** US-011  
+**Title:** Allow navigation to Step 3 after selecting target variable  
+**Preconditions:** A valid dataset is loaded and a target variable is selected  
+**Steps:**  
+1. Select a valid target variable  
+2. Attempt to navigate to Step 3  
+
+**Expected Result:**  
+Step 3 becomes accessible.  
+
 **Status:** Not Executed
 
-### TC-S2-04
-**Title:** Reject dataset with fewer than 10 rows  
-**Preconditions:** User is on Step 2  
-**Steps:** Upload a CSV dataset with fewer than 10 rows  
-**Expected Result:** Validation error appears and Step 3 remains locked  
-**Status:** Not Executed
-
-### TC-S2-05
-**Title:** Reject dataset without numeric columns  
-**Preconditions:** User is on Step 2  
-**Steps:** Upload a dataset with no numeric columns  
-**Expected Result:** Validation error appears and Step 3 remains locked  
-**Status:** Not Executed
-
-### TC-S2-06
-**Title:** Save Column Mapper successfully  
-**Preconditions:** Valid dataset is loaded  
-**Steps:** Open Column Mapper, select target column, click Save  
-**Expected Result:** Green confirmation message appears and Step 3 unlocks  
-**Status:** Not Executed
-
-### TC-S2-07
-**Title:** Keep Step 3 locked before Column Mapper save  
-**Preconditions:** Valid dataset is loaded  
-**Steps:** Do not save Column Mapper  
-**Expected Result:** Step 3 stays locked  
-**Status:** Not Executed
+---
 
 ## Step 3 – Data Preparation
 
-### TC-S3-01
-**Title:** Change missing value handling option  
-**Preconditions:** Step 3 is unlocked  
-**Steps:** Select Median / Mode / Remove rows  
-**Expected Result:** Selected option is applied successfully  
+### TC-S3-10
+**Related User Story:** US-012  
+**Title:** Select missing value handling strategy  
+**Preconditions:** Step 3 is accessible  
+**Steps:**  
+1. Open missing value handling options  
+2. Select one strategy (Mean / Median / Remove rows)  
+
+**Expected Result:**  
+The selected strategy is accepted and displayed as active.  
+
 **Status:** Not Executed
 
-### TC-S3-02
-**Title:** Change normalization option  
-**Preconditions:** Step 3 is unlocked  
-**Steps:** Select Z-score / Min-Max / None  
-**Expected Result:** Selected normalization option is applied  
+---
+
+### TC-S3-11
+**Related User Story:** US-013  
+**Title:** Apply normalization or scaling option  
+**Preconditions:** Step 3 is accessible  
+**Steps:**  
+1. Open normalization options  
+2. Select Z-score / Min-Max / None  
+3. Apply the preprocessing settings  
+
+**Expected Result:**  
+The selected normalization method is applied successfully.  
+
 **Status:** Not Executed
 
-### TC-S3-03
-**Title:** Adjust train-test split slider  
-**Preconditions:** Step 3 is unlocked  
-**Steps:** Move train-test split slider  
-**Expected Result:** Displayed ratio updates correctly  
+---
+
+### TC-S3-12
+**Related User Story:** US-014  
+**Title:** Configure train-test split ratio  
+**Preconditions:** Step 3 is accessible  
+**Steps:**  
+1. Move the train-test split slider  
+2. Observe the displayed split ratio  
+
+**Expected Result:**  
+The displayed ratio updates correctly according to the slider position.  
+
 **Status:** Not Executed
 
-### TC-S3-04
-**Title:** Apply preparation settings  
-**Preconditions:** Step 3 is unlocked  
-**Steps:** Select preprocessing options and click Apply  
-**Expected Result:** Preparation is applied and success feedback is shown  
-**Status:** Not Executed
+---
 
-### TC-S3-05
-**Title:** Display before/after charts  
-**Preconditions:** Preparation applied successfully  
-**Steps:** Review Step 3 output area  
-**Expected Result:** Before/after normalization or class balance charts are displayed  
+### TC-S3-13
+**Related User Story:** US-015  
+**Title:** Allow navigation to Step 4 after preprocessing  
+**Preconditions:** Target variable is selected and preprocessing settings are applied  
+**Steps:**  
+1. Complete preprocessing configuration  
+2. Click Apply  
+3. Attempt to navigate to Step 4  
+
+**Expected Result:**  
+Step 4 becomes accessible only after preprocessing is completed successfully.  
+
 **Status:** Not Executed
