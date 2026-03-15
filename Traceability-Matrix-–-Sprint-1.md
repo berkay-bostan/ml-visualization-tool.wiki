@@ -1,4 +1,6 @@
-# Traceability Matrix – Sprint 1
+# Traceability Matrix 
+
+## Sprint 1
 
 This matrix maps User Manual requirements to Jira User Stories and related test cases for Sprint 1.
 
@@ -16,7 +18,7 @@ This matrix maps User Manual requirements to Jira User Stories and related test 
 
 ---
 
-## Sprint 2 Traceability
+## Sprint 2 
 
 | Requirement ID | Description | User Story ID | Test Case ID |
 |---------------|------------|---------------|--------------|
