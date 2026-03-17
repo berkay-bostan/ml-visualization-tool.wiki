@@ -14,7 +14,7 @@
 **Expected Result:**  
 The selected column is marked as the target variable successfully.  
 
-**Status:** Not Executed
+**Status:** Pass
 
 ---
 
@@ -28,7 +28,7 @@ The selected column is marked as the target variable successfully.
 **Expected Result:**  
 Navigation is blocked and a warning or validation message is displayed.  
 
-**Status:** Not Executed
+**Status:** Pass
 
 ---
 
@@ -43,7 +43,7 @@ Navigation is blocked and a warning or validation message is displayed.
 **Expected Result:**  
 Step 3 becomes accessible.  
 
-**Status:** Not Executed
+**Status:** Pass
 
 ---
 
@@ -60,7 +60,7 @@ Step 3 becomes accessible.
 **Expected Result:**  
 The selected strategy is accepted and displayed as active.  
 
-**Status:** Not Executed
+**Status:** Pass
 
 ---
 
@@ -76,7 +76,7 @@ The selected strategy is accepted and displayed as active.
 **Expected Result:**  
 The selected normalization method is applied successfully.  
 
-**Status:** Not Executed
+**Status:** Pass
 
 ---
 
@@ -91,7 +91,7 @@ The selected normalization method is applied successfully.
 **Expected Result:**  
 The displayed ratio updates correctly according to the slider position.  
 
-**Status:** Not Executed
+**Status:** Pass
 
 ---
 
@@ -107,4 +107,4 @@ The displayed ratio updates correctly according to the slider position.
 **Expected Result:**  
 Step 4 becomes accessible only after preprocessing is completed successfully.  
 
-**Status:** Not Executed
+**Status:** Pass
