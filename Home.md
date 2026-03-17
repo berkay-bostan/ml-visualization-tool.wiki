@@ -36,4 +36,4 @@
 - Risk Register – Sprint 1
 
 ### 📊 Reports
-- Sprint 1 QA Report
+- Sprint 2 QA Report
