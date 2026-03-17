@@ -36,4 +36,26 @@
 - Risk Register – Sprint 1
 
 ### 📊 Reports
+- Sprint 1 QA Report
+
+---
+
+# Sprint 2 — Data Exploration & Preparation
+
+## 🧪 Testing
+- Test Cases — Sprint 2
+- Sprint 2 Metrics
+
+## 📊 Reports
 - Sprint 2 QA Report
+
+## 🔗 Traceability
+- Traceability Matrix — Sprint 1 & Sprint 2
+
+---
+
+## 📌 Notes
+
+- Sprint 1 focused on foundation and system design.
+- Sprint 2 focuses on data exploration and preprocessing validation.
+- All functional user stories are validated through test cases and tracked via traceability matrix.
