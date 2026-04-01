@@ -98,7 +98,7 @@ All requirements are linked to test cases and validation results.
 ## ⚠️ Risk Management
 Risks were identified and mitigated during Sprint 1 and monitored throughout development.
 
-📎 [Risk Register – Sprint 1]
+📎 [Risk Register – Sprint 1](Risk Register – Sprint 1)
 
 ---
 
