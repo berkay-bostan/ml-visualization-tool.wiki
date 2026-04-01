@@ -57,8 +57,6 @@ It enables users to explore clinical datasets, train machine learning models, an
 - Clinical tooltips (plain-language explanations)
 
 📎 [Sprint 3 QA Report]  
-📎 [Sprint 3 Metrics]  
-📎 [Sprint 3 Test Cases]
 
 ---
 
