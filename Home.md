@@ -1,4 +1,4 @@
-# 🧠 ML Visualization Tool for Healthcare – QA Documentation Hub
+# 🧠 ML Visualization Tool for Healthcare 
 
 ## 👥 Team: BitSapiens
 
