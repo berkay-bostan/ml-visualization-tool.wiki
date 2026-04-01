@@ -1,4 +1,5 @@
-# 🧠 ML Visualization Tool for Healthcare 
+# 🧠 ML Visualization Tool for Healthcare – QA Documentation Hub
+
 ## 👥 Team: BitSapiens
 
 | Role | Name |
@@ -26,10 +27,10 @@ It enables users to explore clinical datasets, train machine learning models, an
 - Git workflow & branch protection
 - QA documentation structure established
 
-📎 [Sprint 1 QA Report](Sprint 1 QA Report)  
-📎 [Requirements (QA Extracted) – Sprint 1](Requirements (QA Extracted) – Sprint 1)  
-📎 [Test Cases – Sprint 1](Test Cases – Sprint 1)  
-📎 [Risk Register – Sprint 1](Risk Register – Sprint 1)
+📎 [Sprint 1 QA Report]  
+📎 [Requirements (QA Extracted) – Sprint 1]  
+📎 [Test Cases – Sprint 1]  
+📎 [Risk Register – Sprint 1]
 
 ---
 
@@ -39,9 +40,9 @@ It enables users to explore clinical datasets, train machine learning models, an
 - Data preprocessing (missing values, scaling)
 - Step 2–3 QA validation
 
-📎 [Sprint 2 QA Report](Sprint 2 QA Report)  
-📎 [Test Cases – Sprint 2](Test Cases – Sprint 2)  
-📎 [Sprint 2 Metrics](Sprint 2 Metrics)
+📎 [Sprint 2 QA Report]  
+📎 [Test Cases – Sprint 2]  
+📎 [Sprint 2 Metrics]
 
 ---
 
@@ -55,9 +56,9 @@ It enables users to explore clinical datasets, train machine learning models, an
 - Low Sensitivity warning system
 - Clinical tooltips (plain-language explanations)
 
-📎 [Sprint 3 QA Report](Sprint 3 QA Report)  
-📎 [Sprint 3 Metrics](Sprint 3 Metrics)  
-📎 [Sprint 3 Test Cases](Sprint 3 Test Cases)
+📎 [Sprint 3 QA Report]  
+📎 [Sprint 3 Metrics]  
+📎 [Sprint 3 Test Cases]
 
 ---
 
@@ -68,7 +69,7 @@ It enables users to explore clinical datasets, train machine learning models, an
 - Edge case and error handling validation
 - Clinical interpretation verification
 
-📎 [Test Strategy v1.0](Test Strategy v1.0)
+📎 [Test Strategy v1.0]
 
 ---
 
@@ -79,28 +80,24 @@ It enables users to explore clinical datasets, train machine learning models, an
 - Metric color thresholds (Green / Amber / Red)
 - Domain switching consistency
 
-📎 [Sprint 2 Metrics](Sprint 2 Metrics)  
-📎 [Sprint 3 Metrics](Sprint 3 Metrics)
-
 ---
 
 ## 🔗 Traceability & Coverage
 All requirements are linked to test cases and validation results.
 
-📎 [Traceability Matrix — Sprint 1 & Sprint 2](Traceability Matrix)
+📎 [Traceability Matrix — Sprint 1 & Sprint 2]
 
 ---
 
 ## 📉 Sprint 3 Burndown Chart
-
-📸 *(Insert Jira Burndown Chart Screenshot here)*
+*(Insert Jira Burndown Chart Screenshot here)*
 
 ---
 
 ## ⚠️ Risk Management
 Risks were identified and mitigated during Sprint 1 and monitored throughout development.
 
-📎 [Risk Register – Sprint 1](Risk Register – Sprint 1)
+📎 [Risk Register – Sprint 1]
 
 ---
 
