@@ -46,7 +46,7 @@ It enables users to explore clinical datasets, train machine learning models, an
 
 ---
 
-### 🚀 Sprint 3 — Model & Evaluation (LATEST)
+### ✅ Sprint 3 — Model & Evaluation
 - Model selection & parameter configuration (Step 4)
 - Auto-retrain functionality
 - Performance metrics (Accuracy, Precision, Recall, F1, AUC)
@@ -56,16 +56,36 @@ It enables users to explore clinical datasets, train machine learning models, an
 - Low Sensitivity warning system
 - Clinical tooltips (plain-language explanations)
 
-📎 [Sprint 3 QA Report]  
+📎 [Sprint 3 QA Report]
+
+---
+
+### 🚀 Sprint 4 — Explainability, Ethics & Full Pipeline (LATEST)
+- Feature importance visualization (Step 6)
+- Patient-level explainability (waterfall chart)
+- Clinical sense-check banners
+- What-if analysis (probability shift)
+- Bias detection system (>10% threshold)
+- Subgroup analysis (gender, age)
+- EU AI Act checklist integration
+- Certificate generation (PDF output)
+- Full pipeline validation (Step 1–7)
+
+📎 [Sprint 4 QA Report]  
+📎 [Requirements (QA Extracted) – Sprint 4]  
+📎 [Test Cases – Sprint 4]  
+📎 [Edge Cases – Sprint 4]  
+📎 [Traceability Matrix – Sprint 4]
 
 ---
 
 ## 🧪 QA Strategy & Validation Approach
-- Functional testing across Steps 1–5
-- Performance validation using defined thresholds
-- UI interaction testing (sliders, toggles, dynamic updates)
+- Functional testing across all steps (1–7)
+- Explainability validation (feature importance & waterfall)
+- Bias detection validation (threshold-based testing)
+- UI interaction testing (selectors, toggles, charts)
 - Edge case and error handling validation
-- Clinical interpretation verification
+- End-to-end pipeline testing
 
 📎 [Test Strategy v1.0]
 
@@ -77,34 +97,37 @@ It enables users to explore clinical datasets, train machine learning models, an
 - KNN Canvas Redraw (≤ 16 ms)
 - Metric color thresholds (Green / Amber / Red)
 - Domain switching consistency
+- Certificate generation time (< 10 sec)
 
 ---
 
 ## 🔗 Traceability & Coverage
 All requirements are linked to test cases and validation results.
 
-📎 [Traceability Matrix — Sprint 1 & Sprint 2]
+📎 [Traceability Matrix — Sprint 1 & Sprint 2]  
+📎 [Traceability Matrix — Sprint 4]
 
 ---
 
-## 📉 Sprint 3 Burndown Chart
+## 📉 Sprint 4 Burndown Chart
 *(Insert Jira Burndown Chart Screenshot here)*
 
 ---
 
 ## ⚠️ Risk Management
-Risks were identified and mitigated during Sprint 1 and monitored throughout development.
+Risks were identified and mitigated throughout all sprints.
 
 📎 [Risk Register – Sprint 1]
 
 ---
 
 ## ✅ QA Status
-All features implemented across Sprint 1, Sprint 2, and Sprint 3 have been tested and validated successfully.
+All features implemented across Sprint 1–4 have been tested and validated successfully.
 
 The system meets:
-- Functional requirements
-- Performance thresholds
-- Clinical usability expectations
+- Functional requirements  
+- Performance thresholds  
+- Clinical usability expectations  
+- Explainability and fairness requirements  
 
 ---
