@@ -51,3 +51,25 @@
 ## 🔹 Certificate & Reporting Requirements
 
 - The system shall generate a **PDF certificate** via API endpoint:
+
+- The generated PDF shall include:
+- Selected domain
+- Model name
+- Performance metrics (**at least 6**)
+- Bias findings
+- Checklist status
+
+- The system shall generate the PDF in **under 10 seconds**
+
+---
+
+## 🔹 End-to-End Requirements
+
+- The system shall support **full pipeline execution** from Step 1 to Step 7
+
+- The system shall **not crash** during full execution
+
+- The system shall enforce **step locks correctly**
+- Users cannot skip required steps
+
+- The system shall work correctly with a **newly uploaded CSV dataset**
