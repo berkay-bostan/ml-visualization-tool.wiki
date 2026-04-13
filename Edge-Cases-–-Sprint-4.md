@@ -1,6 +1,4 @@
-# Edge Cases – Sprint 4
 
----
 
 ## 🔹 Step 6 – Explainability Edge Cases
 
