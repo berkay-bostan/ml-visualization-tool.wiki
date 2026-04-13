@@ -1,4 +1,4 @@
-# Requirements (QA Extracted) – Sprint 4
+
 
 ---
 
