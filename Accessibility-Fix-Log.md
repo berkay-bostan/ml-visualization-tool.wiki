@@ -1,4 +1,4 @@
-# Accessibility Fix Log
+
 
 ## Identified Issues and Fixes
 
